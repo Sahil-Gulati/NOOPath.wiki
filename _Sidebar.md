@@ -1,2 +1,2 @@
-## Noopath.setPath
-## Noopath.setIgnorePaths
+##### Noopath.setPath
+##### Noopath.setIgnorePaths
