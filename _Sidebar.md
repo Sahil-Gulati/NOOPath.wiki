@@ -1,2 +1,9 @@
-> [Noopath.setPath](google.com)<br/>
-> [Noopath.setIgnorePaths](google.com)
+> [Noopath.setPath()](google.com)<br/>
+> [Noopath.setIgnorePaths()](google.com)<br/>
+> [Noopath.setIgnoreExtensions()](google.com)<br/>
+> [Noopath.getConfig()](google.com)<br/>
+> [Noopath.getFromConfig()](google.com)<br/>
+> [Noopath.load()](google.com)<br/>
+> [Noopath.loadByFilter()](google.com)<br/>
+> [Noopath.loadOrElse()](google.com)<br/>
+> [Noopath.getAll()](google.com)<br/>
