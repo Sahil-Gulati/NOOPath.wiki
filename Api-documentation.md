@@ -27,5 +27,18 @@
 #### 8. Noopath.loadOrElse(...filenames)
 > _This function will return first existing filename. We can pass variable no. of parameters to these functions. This function will sequencially check for each argument(filename)._
 
-#### 9. Noopath.getAll(filename)
+#### 9. Noopath.loadFromFolder(folder, filename)
+> _(Added in v1.4.0) This function will help you retrieve filename on the basis of folder name and filename (both given as string)_<br/>
+> _Note:_
+> * `Parent folder can be at any level from bottom to top. Its not just stick to just parent folder.`
+
+#### 10. Noopath.debug(bool)
+> _(Added in v1.4.0) This function will help you get console logs for files loaded, filtered or retrieved through loading functions. It can be used for debugging purpose when you are not sure which file is loading._
+
+#### 11. Noopath.getAll(filename)
 > _It will return all filepaths by filename which can be gathered during filtering out._
+
+#### 12 Noopath.clear()
+> _By default noopath holds first b structure retrieved and keep on performing loading, filtering operation on that particular object for preventing repeated calculations. There can be case when you want to re-retrieve folder structure within the running code. This will clear old object._<br/>
+> _Note:_
+> * `This function will clear previously obtained object. After cleaning object will re-initiated by reading folder structure again.`
