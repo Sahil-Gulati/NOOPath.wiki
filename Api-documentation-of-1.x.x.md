@@ -39,6 +39,6 @@
 > _It will return all filepaths by filename which can be gathered during filtering out._
 
 #### 12 Noopath.clear()
-> _By default noopath holds first b structure retrieved and keep on performing loading, filtering operation on that particular object for preventing repeated calculations. There can be case when you want to re-retrieve folder structure within the running code. This will clear old object._<br/>
+> _(Added in v1.4.0) By default noopath holds first b structure retrieved and keep on performing loading, filtering operation on that particular object for preventing repeated calculations. There can be case when you want to re-retrieve folder structure within the running code. This will clear old object._<br/>
 > _Note:_
 > * `This function will clear previously obtained object. After cleaning object will re-initiated by reading folder structure again.`
