@@ -6,4 +6,7 @@
 > [Noopath.load()](https://github.com/Sahil-Gulati/NOOPath/wiki/Api-documentation#6-noopathloadfilename)<br/>
 > [Noopath.loadByFilter()](https://github.com/Sahil-Gulati/NOOPath/wiki/Api-documentation#7-noopathloadbyfilterfilename-filter_regex_string)<br/>
 > [Noopath.loadOrElse()](https://github.com/Sahil-Gulati/NOOPath/wiki/Api-documentation#8-noopathloadorelsefilenames)<br/>
+> [Noopath.loadFromFolder()](https://github.com/Sahil-Gulati/NOOPath/wiki/Api-documentation-of-1.x.x#9-noopathloadfromfolderfolder-filename)<br/>
+> [Noopath.debug()](https://github.com/Sahil-Gulati/NOOPath/wiki/Api-documentation-of-1.x.x#10-noopathdebugbool)<br/>
 > [Noopath.getAll()](https://github.com/Sahil-Gulati/NOOPath/wiki/Api-documentation#9-noopathgetallfilename)<br/>
+> [Noopath.clear()](https://github.com/Sahil-Gulati/NOOPath/wiki/Api-documentation-of-1.x.x#12-noopathclear)<br/>
